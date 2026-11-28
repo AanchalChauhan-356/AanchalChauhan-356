@@ -129,5 +129,5 @@ Working on something with data or AI? Hiring for an ML internship? Or just want 
 [![Email](https://img.shields.io/badge/Write_me_an_Email-E8749A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aanchalchauhan819@gmail.com)
 
 <p align="center">
-  <i>🌸 Curious like a lotus · 🌿 Rooted like a forest · 🌊 Deep like the ocean 🌸</i>
+  <i>🌸 Curious · Driven by data · Always learning 🌸</i>
 </p>
